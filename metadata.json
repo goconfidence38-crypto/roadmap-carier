@@ -1,0 +1,6 @@
+{
+  "name": "Roadmap Karier",
+  "description": "Aplikasi pembuat peta jalan karier interaktif berdasarkan jurusan atau pekerjaan impian, lengkap dengan visualisasi skill, sertifikat, estimasi gaji, pembahasan mendalam, dan rekomendasi universitas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
